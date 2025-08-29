@@ -1,0 +1,35 @@
+How to run : 
+	using <script> tag in body of html
+	
+	we can also do in title: 
+	<script src="filname.js"></script>
+
+
+variables : 
+	There are two ways to declare a variable:
+
+	let :  which we can re-assign.
+	const : which we can’t re-assign and will throw an error if we try
+
+
+
+Data Types: 
+	1)BigInt
+	2)string
+	3)boolean
+	4)undefined
+	5)object : store collection of data
+	6)symbol
+	7)null
+	8)number
+
+
+comparisons : 
+	- For a strict equality check ===
+	- For a non-strict check ==
+	- Comparison operators return a boolean value.
+	Strings are compared letter-by-letter in the “dictionary” order.
+	When values of different types are compared, they get converted to numbers (with the exclusion of a strict equality check).
+	The values null and undefined equal == each other and do not equal any other value.
+	Be careful when using comparisons like > or < with variables that can occasionally be null/undefined. 
+	Checking for null/undefined separately is a good idea
