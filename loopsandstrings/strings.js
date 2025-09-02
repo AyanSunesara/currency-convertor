@@ -32,3 +32,7 @@ console.log(`The cost of ${obj.item} is ${obj.price} rupees`);
 //str.toUpperCase()
 //str.toLowerCase()
 //str.trim() - removes white spaces either from start or end not from between
+//str.slice(start, end) - returns part of string
+//str1.concat(str2) - joins str2 with str1, we can use str1 + str2
+//str.replace(searchVal, newVal)
+//str.charAt(index) 
