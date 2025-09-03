@@ -76,3 +76,16 @@ console.log(splcarr);
 //to add through splice
 splcarr.splice(1,0,55);
 console.log(splcarr)
+
+
+//practice qs
+
+let companies = ["Bloom", "Microsoft", "Uber", "Google", "IBM", "Netflix"];
+companies.splice(0,1);
+console.log(companies);
+
+companies.splice(1,1,"Ola");
+console.log(companies);
+
+companies.push("Amazon");
+console.log(companies);
