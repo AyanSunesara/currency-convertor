@@ -57,11 +57,59 @@ element.innerHTML
 element.textContent - 
 */
 
-let appendHeading = document.querySelector("h2");
+// let appendHeading = document.querySelector("h2");
 
-appendHeading.innerText += " from Ayan";
+// appendHeading.innerText += " from Ayan";
 
-let div = document.querySelectorAll(".box");
-div[0].innerText = "changed first";
-div[1].innerText = "changed second";
-div[2].style.background = "orange";
+// let div = document.querySelectorAll(".box");
+// div[0].innerText = "changed first";
+// div[1].innerText = "changed second";
+// div[2].style.background = "orange";
+
+
+// let div = document.querySelector("div");
+// console.log(div);
+
+// let divClass = div.getAttribute("class");
+// console.log(divClass);
+
+// div.setAttribute("class", "newclass");
+// let newclass = div.getAttribute("class");
+// console.log(newclass);
+
+//style attribute
+//node.style 
+// let div = document.querySelector("div"); //by default it only get 1 div 
+// div.style.background = "green";
+// div.innerText = "HELLO";
+
+//how to add new element now 
+// let elbtn = document.createElement("button");
+// elbtn.innerText = "click me";
+
+// let div = document.querySelector("div");
+// //div.append(elbtn);
+// div.prepend(elbtn);
+//div.before(elbtn);
+//now to display we have 4 ways
+/*
+let el = document.createElement("div");
+
+1)node.append(el) //add the el at the end of the node
+2)node.prepend(el) //adds at the start of the node
+3)node.before(el) //adds before the node
+4)node.after(el) //adds after the node
+
+
+delete element : 
+node.remove();
+
+
+*/
+
+let newHeading = document.createElement("h1");
+newHeading.innerHTML = "<i> New Heading </i>";
+
+document.querySelector("body").prepend(newHeading);
+
+newHeading.remove();
