@@ -1,0 +1,11 @@
+/* Default (light mode) */
+.light {
+    background-color: white;
+    color: black;
+}
+
+/* Dark mode */
+.dark {
+    background-color: black;
+    color: white;
+}
