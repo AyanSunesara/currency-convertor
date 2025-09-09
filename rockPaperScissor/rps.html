@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="rps.css">
+</head>
+<body>
+    <!--Header-->
+    <div class="header">
+        <h1 class="header_h1">Rock Paper Scissor Game</h1>
+    </div>
+
+    <!--Rock Paper Scissor Buttons-->
+    <div class="container">
+        <div class="game">
+            <button class="btn"><img src="images/rock.png"></button>
+            <button class="btn"><img src="images/paper.png"></button>
+            <button class="btn"><img src="images/scissors.png"></button>
+        </div>
+    </div>
+
+    <!--Player Selection and CPU Selection-->
+    <div class="scorecard">
+        <div class="player_scorecard score">
+            <p class="player_score points">0</p>
+            <p class="player">You</p>
+        </div>
+
+        <div class="cpu_scorecard score">
+            <p class="cpu_score points">0</p>
+            <p class="comp">Comp</p>
+        </div>
+    </div>
+
+    <!--Message Container-->
+    <div class="message-wrapper">
+        <div class="msg-container">
+            <p class="msg">Pick Your Move</p>
+        </div>
+        <button class="reset-button hide">Reset Button</button>
+    </div>
+
+    <script src="rps.js"></script>
+</body>
+</html>

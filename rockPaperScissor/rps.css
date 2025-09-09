@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/*header style*/
+.header{
+    height: 5rem;
+    background-color: rgb(4, 4, 42);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.header_h1{
+    color: rgb(254, 242, 242);
+    font-family:'Times New Roman', Times, serif;
+}
+
+/*header style ends here*/
+
+
+/*game style*/
+.container{
+    height: 45vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin: auto;   /* centers block inside parent */
+
+}
+
+.game{
+    height: 18vmin;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 10vmin;
+    margin-top: 4rem;
+}
+
+.btn{
+    border: none;
+    background: none;
+    cursor: pointer;
+}
+
+/* default button image */
+.btn img {
+    height: 25vmin;
+    width: 25vmin;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* hover effect */
+.btn:nth-child(1) img:hover {
+    border: 5px solid rgb(225, 20, 123);
+}
+
+.btn:nth-child(2) img:hover {
+    border: 5px solid rgb(116, 8, 149);
+}
+
+.btn:nth-child(3) img:hover {
+    border: 5px solid rgb(3, 96, 136);
+}
+
+/* clicked/selected effect */
+.btn.selected:nth-child(1) img {
+    border: 5px solid rgb(225, 20, 123);
+}
+
+.btn.selected:nth-child(2) img {
+    border: 5px solid rgb(116, 8, 149);
+}
+
+.btn.selected:nth-child(3) img {
+    border: 5px solid rgb(3, 96, 136);
+}
+
+.btn.disabled {
+    pointer-events: none;   /* disables clicks and hover */
+}
+
+/*scorecard*/
+.scorecard{
+    height: 20vh;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 8vmin;
+}
+
+.score{
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.points{
+    font-size: 3rem;
+}
+
+/*message container*/
+.message-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+
+.hide{
+    display: none;
+}
+
+.reset-button {
+    background-color: #7ac356;       /* box background */
+    border: 1.5px solid transparent;       /* border around it */
+    border-radius: 12px;           /* optional rounded corners */
+    padding: 1rem 1rem;         /* space around the text */
+    text-align: center;
+    font-size: 1.2rem;
+    font-weight: 550;
+    font-family: 'Times New Roman', Times, serif;
+    color: #fcfcfc;
+}
+
+.reset-button:hover{
+    cursor: pointer;
+    background-color: #3e831c;
+}
+
+.msg-container {
+    display: inline-block;        /* box adjusts to text size */
+    background-color: #eee;       /* box background */
+    border: 1.5px solid #333;       /* border around it */
+    border-radius: 12px;           /* optional rounded corners */
+    padding: 1rem 1rem;         /* space around the text */
+    max-width: 90%;               /* prevents it from being too wide */
+    overflow-wrap: break-word;    /* wraps long words */
+    text-align: center;
+}
+
+.msg {
+    font-size: 1.2rem;
+    font-weight: 550;
+    color: #222;
+}
+
+.draw_msg{
+    background-color: rgba(133, 56, 56, 0.637);
+}
+
+.win_msg{
+    background-color: rgb(93, 158, 93);
+}
+
+.loose_msg{
+    background-color: rgb(136, 36, 36);
+}
+
+.draw_msg .msg {
+    color: #fff;
+}
+
+.win_msg .msg {
+    color: rgb(35, 25, 25);
+}
+
+.loose_msg .msg {
+    color: #fff;
+}
